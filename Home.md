@@ -6,7 +6,7 @@ It is an unfinished attempt for now.
 Currently this project works only on Windows with [CefSharp](https://github.com/cefsharp/CefSharp) as a browser component.
 I also have plans to make it work on Linux. But I did not find a suitable browser component for now.
 
-See more details on Browser Components page.
+See more details on [[Browser Components|Browser-Components]] page.
 
 ### Project Structure
 
