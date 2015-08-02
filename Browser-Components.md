@@ -17,7 +17,8 @@ Unfortunately, it does not support Mono/Linux.
 That probably will not change in nearest future (see [Mono Support?](https://github.com/cefsharp/CefSharp/issues/114)).
 
 ### CefGlue
-CefGlue supports Mono, but it is broken on Linux (see [Linux Support](http://www.bytebucket.org/xilium/xilium.cefglue/issues/108/linux-support)).
+CefGlue supports Mono, but it is broken on Linux (see [Linux Support](http://www.bytebucket.org/xilium/xilium.cefglue/issues/108/linux-support)). I think that there is a good chance that this problem will be solved.
+
 Unlike CefSharp, CefGlue does not have NuGet package and requires you to download and copy a lot of CEF binaries manually.
 
 ## System.Windows.Forms.WebBrowser (Mono)
