@@ -7,7 +7,7 @@
 CEF should also support Web Components (I did not test that). Not many browsers support them for now (see: [Are We Componentized Yet?](http://jonrimmer.github.io/are-we-componentized-yet/)).
 
 Currently, CEF looks like a best choice for an embedded browser.
-As a drawback it requires a lot of native binaries.
+As a drawback, it requires a lot of native binaries.
 
 CEF has two main .NET wrappers: [CefSharp](https://github.com/cefsharp/CefSharp) and [CefGlue](http://www.bytebucket.org/xilium/xilium.cefglue/wiki/Home).
 
