@@ -19,3 +19,6 @@ That probably will not change in nearest future (see [Mono Support?](https://git
 ### CefGlue
 CefGlue supports Mono, but it is broken on Linux (see [Linux Support](http://www.bytebucket.org/xilium/xilium.cefglue/issues/108/linux-support)).
 Unlike CefSharp, CefGlue does not have NuGet package and requires you to download and copy a lot of CEF binaries manually.
+
+## System.Windows.Forms.WebBrowser (Mono)
+On Linux this component relies on libgluezilla, which was removed from Linux repositories and discouraged to use (see [Doesn't work after dropping libgluezilla](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=694948)).  
