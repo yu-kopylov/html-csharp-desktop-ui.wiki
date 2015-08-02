@@ -1,8 +1,8 @@
 # Browser Components
 
-## [Chromium Embedded Framework (CEF)](https://bitbucket.org/chromiumembedded/cef)
+## Chromium Embedded Framework (CEF)
 
-CEF has a built in developer tools.
+[CEF](https://bitbucket.org/chromiumembedded/cef) has a built in developer tools.
 
 CEF should also support Web Components (I did not test that). Not many browsers support them for now (see: [Are We Componentized Yet?](http://jonrimmer.github.io/are-we-componentized-yet/)).
 
