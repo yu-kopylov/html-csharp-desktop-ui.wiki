@@ -23,3 +23,8 @@ Unlike CefSharp, CefGlue does not have NuGet package and requires you to downloa
 
 ## System.Windows.Forms.WebBrowser (Mono)
 On Linux this component relies on libgluezilla, which was removed from Linux repositories and discouraged to use (see [Doesn't work after dropping libgluezilla](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=694948)).  
+
+## webkit-sharp (Mono)
+This component works on Linux. I tested it on Linux Mint 17.2 Rafaela.
+
+This component seems obsolete and does not allow much customisation. In particular, it does not allow to replace its network code for obtaining web content.
