@@ -1,5 +1,4 @@
-This project is an attempt to build a .NET desktop application with HTML/JS as layer for user interface.
-It is an unfinished attempt for now.
+This project is an attempt to build a cross-platform .NET desktop application with HTML/JS as a layer for the user interface.
 
 ### Supported Operating Systems
 
